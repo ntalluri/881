@@ -7,5 +7,6 @@ The authors suggest two fixes. First, design the study well; spread biological g
 I've always been surprised that running samples on two different days is enough to create a batch effect. I assumed the biology would be the strongest signal in the data, but in many of these datasets the processing date explained more of the variation than the biological groups did. It makes a little bit more sense once I considered that the date stands in for things like lab temperature, ozone levels, or reagent quality. 
 
 DISSCUSSION QUESTIONS:
-4. Could batch correction remove any real biological signal?
-16. Many studies combine public data sets from different labs. Is that safe to do when we have to worry about batch effects?
+1) Could batch correction remove any real biological signal?
+
+2) Many studies combine public data sets from different labs. Is that safe to do when we have to worry about batch effects?
